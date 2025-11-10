@@ -1,0 +1,89 @@
+/* 1. Reset Básico e Fundo do Corpo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0; /* Fundo cinza claro */
+    color: #333;
+    display: flex; /* Permite centralizar todo o conteúdo principal */
+    flex-direction: column;
+    align-items: center; /* Centraliza horizontalmente */
+    min-height: 100vh; /* Ocupa toda a altura da tela */
+}
+
+/* 2. Estilo do Cabeçalho (Header) */
+header {
+    width: 100%;
+    background-color: #4a235a; /* Cor roxa/vinho escura do topo */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px; /* Espaço entre o cabeçalho e o card */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.8em;
+    margin-bottom: 15px; /* Espaço para o nome */
+}
+
+/* 3. Estilo da Navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Espaço maior entre os links */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #b189c4; /* Cor mais clara ao passar o mouse */
+}
+
+/* 4. Estilo do Card Principal (Main Content) */
+main {
+    width: 90%;
+    max-width: 700px; /* Limita a largura do card */
+    margin: 30px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra mais destacada */
+}
+
+/* 5. Estilo das Seções Internas */
+section {
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+section h2 {
+    color: #4a235a; /* Cor do título igual à do cabeçalho */
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    /* Linha sutil para separar (opcional) */
+    /* border-bottom: 1px solid #ddd; */ 
+}
+
+/* 6. Estilo do Rodapé (Para ficar na parte inferior) */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto; /* Empurra o rodapé para o fundo se houver espaço */
+    background-color: #4a235a; 
+    color: white;
+    font-size: 0.8em;
+}

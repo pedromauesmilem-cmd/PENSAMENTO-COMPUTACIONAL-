@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Maués - Meu Portfólio</title>
+    
+    <style>
+        /* 1. Reset Básico e Fundo do Corpo */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f0f0; /* Fundo cinza claro */
+            color: #333;
+            /* Flexbox para centralizar todo o conteúdo principal */
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            min-height: 100vh;
+        }
+
+        /* 2. Estilo do Cabeçalho (Header: Topo Roxo Escuro) */
+        header {
+            width: 100%;
+            background-color: #4a235a; /* Cor roxa/vinho escura do topo */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-bottom: 30px; 
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.8em;
+            margin-bottom: 15px; 
+        }
+
+        /* 3. Estilo da Navegação */
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px; 
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: normal;
+            padding: 5px 10px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #b189c4; /* Cor mais clara ao passar o mouse */
+        }
+
+        /* 4. Estilo do Card Principal (Main Content) */
+        main {
+            width: 90%;
+            max-width: 700px; /* Limita a largura do card */
+            margin: 30px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px; /* Cantos arredondados */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra destacada */
+        }
+
+        /* 5. Estilo das Seções Internas */
+        section {
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+
+        section h2, section h3 {
+            color: #4a235a; /* Cor dos títulos igual à do cabeçalho */
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        
+        section p {
+            margin-top: 5px;
+        }
+        
+        section ul {
+            list-style: none; /* Remove os marcadores de lista */
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        /* 6. Estilo do Rodapé */
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: auto; 
+            background-color: #4a235a; 
+            color: white;
+            font-size: 0.8em;
+        }
+        
+        /* Estilo para links em geral */
+        a {
+            color: #b189c4;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>Pedro Maues Maia Milem</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Quem sou</a></li> 
+                <li><a href="#projetos">Meus Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="sobre">
+            <h2>Quem sou</h2>
+            <p>Olá! Sou estudante de Engenharia de Produção e estou aprendendo sobre HTML na disciplina de Pensamento Computacional.</p>
+        </section>
+
+        <section id="projetos">
+            <h2>Meus projetos</h2>
+            <p>Aqui estão alguns projetos que estou desenvolvendo durante o curso e em meus estudos pessoais.</p>
+            <ul>
+                <li><a href="#">Projeto 1: Nome do Projeto</a></li>
+                <li><a href="#">Projeto 2: Nome do Projeto</a></li>
+            </ul>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Você pode entrar em contato comigo pelo e-mail: <a href="mailto:pedro.maues@email.com">pedromauesmilem@gmail.com</a></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Fortaleza, CE - 2025 | Desenvolvido por Pedro Maués</p>
+    </footer>
+
+</body>
+</html>
